@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ChefMaster — Sobremesas</title>
+  <meta name="description" content="Sobremesas artesanais do restaurante ChefMaster — Campinas." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/stylecardapio.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand-logo">
+      <img src="img/CHEF MASTER.png" alt="Logo ChefMaster">
+      <a class="brand" href="#">
+        ChefMaster <span class="brand-sub">Restaurante Gourmet — Campinas</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <button id="navToggle" class="nav-toggle">☰</button>
+      <ul id="navList" class="nav-list">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="porcao.html">Porções</a></li>
+        <li><a href="sobremesas.html" class="active">Sobremesas</a></li>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section id="menu" class="section container">
+  <div class="section-header">
+    <h1>Nossas Sobremesas</h1>
+    <p>Doces artesanais preparados para fechar sua experiência com perfeição.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">Todas</button>
+    <button class="filter" data-filter="doces">Doces</button>
+    <button class="filter" data-filter="chocolate">Chocolates</button>
+    <button class="filter" data-filter="gelados">Gelados</button>
+  </div>
+
+  <div id="menuGrid" class="cards-grid large">
+
+    <!-- Petit Gâteau -->
+    <article class="card" data-category="chocolate">
+      <img src="https://harald.com.br/wp-content/uploads/2020/04/petitgateau-unique-700x520-1.jpg" alt="Petit Gâteau">
+      <div class="card-body">
+        <h3>Petit Gâteau</h3>
+        <p>Bolo de chocolate com interior cremoso, servido com sorvete de creme.</p>
+        <div class="card-actions">
+          <span class="price">R$ 26,90</span>
+          <button class="btn small"
+            data-dish='{"name":"Petit Gâteau","price":"R$ 26,90","desc":"Bolo de chocolate com interior cremoso, servido com sorvete de creme."}'>Ver</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Torta de Limão -->
+    <article class="card" data-category="doces">
+      <img src="https://receitatodahora.com.br/wp-content/uploads/2022/12/torta-de-limao-sem-gelatina-receita-toda-hora.jpg" alt="Torta de Limão">
+      <div class="card-body">
+        <h3>Torta de Limão</h3>
+        <p>Base crocante, creme de limão e cobertura de merengue maçaricado.</p>
+        <div class="card-actions">
+          <span class="price">R$ 18,90</span>
+          <button class="btn small"
+            data-dish='{"name":"Torta de Limão","price":"R$ 18,90","desc":"Base crocante, creme de limão e cobertura de merengue maçaricado."}'>Ver</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Cheesecake -->
+    <article class="card" data-category="doces">
+      <img src="https://conteudo.imguol.com.br/c/entretenimento/04/2020/08/10/cheesecake-com-calda-de-frutas-vermelhas-1597080856359_v2_1x1.jpg" alt="Cheesecake">
+      <div class="card-body">
+        <h3>Cheesecake de Frutas Vermelhas</h3>
+        <p>Cheesecake cremoso com calda artesanal de frutas vermelhas.</p>
+        <div class="card-actions">
+          <span class="price">R$ 24,90</span>
+          <button class="btn small"
+            data-dish='{"name":"Cheesecake","price":"R$ 24,90","desc":"Cheesecake cremoso com calda artesanal de frutas vermelhas."}'>Ver</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Brownie -->
+    <article class="card" data-category="chocolate">
+      <img src="https://www.receiteria.com.br/wp-content/uploads/brownie-de-chocolate.jpg" alt="Brownie">
+      <div class="card-body">
+        <h3>Brownie com Chocolate Belga</h3>
+        <p>Brownie úmido com chocolate belga e nozes.</p>
+        <div class="card-actions">
+          <span class="price">R$ 19,90</span>
+          <button class="btn small"
+            data-dish='{"name":"Brownie","price":"R$ 19,90","desc":"Brownie úmido com chocolate belga e nozes."}'>Ver</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Sorvete -->
+    <article class="card" data-category="gelados">
+      <img src="https://static.itdg.com.br/images/640-440/4538e714d854189b601b1b2db9114927/sorvete.jpg" alt="Sorvete Artesanal">
+      <div class="card-body">
+        <h3>Sorvete Artesanal</h3>
+        <p>Bola de sorvete artesanal nos sabores chocolate, creme ou morango.</p>
+        <div class="card-actions">
+          <span class="price">R$ 14,90</span>
+          <button class="btn small"
+            data-dish='{"name":"Sorvete Artesanal","price":"R$ 14,90","desc":"Sorvete artesanal nos sabores chocolate, creme ou morango."}'>Ver</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Sundae -->
+    <article class="card" data-category="gelados">
+      <img src="https://www.sabornamesa.com.br/media/k2/items/cache/8dfcf9615714a448ac03e0f92b733d6b_XL.jpg" alt="Sundae">
+      <div class="card-body">
+        <h3>Sundae de Chocolate</h3>
+        <p>Sorvete de creme com calda quente de chocolate e castanhas.</p>
+        <div class="card-actions">
+          <span class="price">R$ 22,90</span>
+          <button class="btn small"
+            data-dish='{"name":"Sundae de Chocolate","price":"R$ 22,90","desc":"Sorvete de creme com calda quente de chocolate e castanhas."}'>Ver</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2025 ChefMaster — Todos os direitos reservados</p>
+    <div class="socials">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/scriptcardapio.js"></script>
+
+</body>
+</html>

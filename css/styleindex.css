@@ -1,0 +1,365 @@
+:root {
+  --bg: #0a0a0a;
+  --text: #d6d6d6;
+  --accent: #d4af37;
+  --accent-soft: rgba(212,175,55,.15);
+  --radius: 18px;
+  --container: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: var(--container);
+  margin: auto;
+  padding: 2rem;
+}
+
+/* HEADER */
+.site-header {
+  position: sticky;
+  top: 0;
+  background: #000;
+  border-bottom: 1px solid rgba(212,175,55,.25);
+  z-index: 100;
+  height: 70px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.brand-logo img {
+  height: 64px;        /* aumenta de verdade */
+  width: auto;
+  object-fit: contain;
+}
+
+.brand {
+  font-family: "Playfair Display", serif;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+
+.brand span {
+  display: block;
+  font-size: .7rem;
+  color: var(--text);
+}
+
+.nav-list {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav-list a:hover {
+  color: var(--accent);
+}
+
+/* HERO */
+.hero {
+  min-height: 80vh; /* ← NÃO usa height fixo */
+  background:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.7)),
+    url('https://laparola.com.br/wp-content/uploads/2025/03/comidas-tipicas-do-Brasil.jpg')
+    center/cover;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3.2rem;
+  color: var(--accent);
+}
+
+.hero h1 span {
+  color: #fff;
+}
+
+.hero p {
+  margin: 1rem 0 2rem;
+  font-size: 1.2rem;
+}
+
+/* BOTÕES */
+.btn {
+  padding: 1rem 2.8rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent), #f5d76e);
+  color: #000;
+  box-shadow: 0 0 25px rgba(212,175,55,.35);
+}
+
+.btn.primary:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 0 45px rgba(245,215,110,.7);
+}
+
+.btn.ghost {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+.btn.ghost:hover {
+  background: var(--accent);
+  color: #000;
+  transform: translateY(-3px);
+}
+
+/* SEÇÕES */
+.section {
+  padding: 4rem 0;
+}
+
+.section.alt {
+  background: #050505;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  color: var(--accent);
+  letter-spacing: .5px;
+  margin-bottom: .5rem;
+}
+
+.section-header p {
+  font-size: 1.1rem;
+  opacity: .85;
+}
+
+.sobre-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.sobre-text h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.6rem;
+  color: var(--accent);
+  margin-bottom: 1.2rem;
+}
+
+.sobre-text p {
+  font-size: 1.05rem;
+  max-width: 520px;
+}
+
+.sobre-img img {
+  max-width: 480px;
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: 0 20px 40px rgba(0,0,0,.6);
+}
+
+
+/* DESTAQUES */
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.highlight-card {
+  background: #0f0f0f;
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: .3s;
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+}
+
+.highlight-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.highlight-info {
+  padding: 1.5rem;
+}
+
+.highlight-info {
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+  align-items: center; /* centraliza tudo */
+  text-align: center;
+}
+
+.highlight-btn {
+  margin-top: .4rem;
+  padding: .75rem 2.4rem;
+  border-radius: 50px;
+  background: linear-gradient(135deg, var(--accent), #f1d67a);
+  color: #000;
+  font-weight: 700;
+  font-size: .95rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  text-decoration: none;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.highlight-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(212,175,55,.45);
+}
+
+/* COZINHA */
+.cozinha-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.5rem;
+}
+
+.cozinha-card {
+  background: linear-gradient(180deg, #111, #070707);
+  padding: 1.8rem;
+  border-radius: 22px;
+  text-align: center;
+  transition: .4s;
+}
+
+.cozinha-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(212,175,55,.25);
+}
+
+.cozinha-card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 1.2rem;
+}
+
+.cozinha-card h3 {
+  font-family: "Playfair Display", serif;
+  color: var(--accent);
+  font-size: 1.4rem;
+}
+
+/* COZINHEIROS */
+.cozinheiros-content {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.cozinheiros-image img {
+  max-width: 400px;
+}
+
+.chefs-img img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 18px;
+  margin: 0 auto 2.5rem;
+  display: block;
+  box-shadow: 0 12px 30px rgba(0,0,0,.6);
+}
+
+/* FOOTER */
+.site-footer {
+  border-top: 1px solid var(--accent-soft);
+  padding: 2.5rem 0;
+  background: #000;
+  position: relative;
+  z-index: 2;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-footer .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.socials a {
+  color: var(--accent); /* Dourado */
+  font-size: 1.6rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.socials a:hover {
+  transform: scale(1.1);
+  color: #fff; /* Cor branca no hover */
+}
+
+.socials a i {
+  font-size: 1.8rem; /* Tamanho dos ícones */
+}
+
+/* SCROLL REVEAL */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity .9s ease, transform .9s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

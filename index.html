@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ChefMaster — Restaurante Gourmet</title>
+  <meta name="description" content="ChefMaster: experiência gastronômica brasileira contemporânea." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styleindex.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <!-- AJUSTES EXTRAS (PODE FICAR AQUI) -->
+  <style>
+    .cozinha-card p {
+      font-size: .9rem;
+      color: #cfcfcf;
+      margin-top: .4rem;
+      line-height: 1.4;
+    }
+
+    .cozinheiros-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .cozinheiros-image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .cozinheiros-image img {
+      max-width: 280px;
+    }
+
+    @media (max-width: 768px) {
+      .cozinheiros-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand-logo reveal">
+      <img src="img/CHEF MASTER.png" alt="ChefMaster">
+      <a class="brand" href="#">ChefMaster<span>Restaurante Gourmet</span></a>
+    </div>
+
+    <nav class="main-nav reveal">
+      <ul class="nav-list">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="porcao.html">Porções</a></li>
+        <li><a href="sobremesas.html">Sobremesas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content reveal">
+    <h1>Sabores do Brasil<br><span>em uma experiência memorável</span></h1>
+    <p>Culinária brasileira contemporânea com identidade, técnica e paixão.</p>
+
+    <div class="hero-actions">
+      <a href="pedido.html" class="btn primary">Reservar Mesa</a>
+      <a href="cardapio.html" class="btn ghost">Ver Cardápio</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section container">
+  <div class="sobre-grid">
+    <div class="sobre-text reveal">
+      <h2>Sobre o ChefMaster</h2>
+      <p>
+        O <strong>ChefMaster</strong> é um restaurante que valoriza a culinária brasileira
+        com um olhar contemporâneo, respeitando ingredientes, técnicas e tradições.
+      </p>
+      <p>
+        Nosso ambiente é pensado para proporcionar conforto, elegância e uma experiência
+        gastronômica completa — do atendimento ao último detalhe do prato.
+      </p>
+    </div>
+
+    <div class="sobre-img reveal">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+        alt="Ambiente do restaurante">
+    </div>
+  </div>
+</section>
+
+<!-- DESTAQUES -->
+<section class="section alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <h2>Destaques da Casa</h2>
+      <p>Pratos que representam nossa identidade</p>
+    </div>
+
+    <div class="highlights-grid">
+      <article class="highlight-card reveal">
+        <img src="https://senhoracomidinha.com.br/loja/wp-content/uploads/2020/05/1580159623.jpg">
+        <div class="highlight-info">
+          <h3>Picanha na Brasa</h3>
+          <p>Corte selecionado, grelhado no ponto.</p>
+          <a href="cardapio.html#picanha" class="btn highlight-btn">
+            Ver
+          </a>
+        </div>
+      </article>
+
+      <article class="highlight-card reveal">
+        <img src="https://static.itdg.com.br/images/1200-630/d59df3673a8fcd365af0caac830ed377/324510-original.jpg">
+        <div class="highlight-info">
+          <h3>Salmão Grelhado</h3>
+          <p>Fresco, leve e harmonizado com ervas.</p>
+          <a href="cardapio.html#salmao" class="btn highlight-btn">
+            Ver
+          </a>
+        </div>
+      </article>
+
+      <article class="highlight-card reveal">
+        <img src="https://fricassedefrango.com.br/wp-content/uploads/2025/07/como-fazer-frango-a-parmegiana-com-pure-de-batata.jpg">
+        <div class="highlight-info">
+          <h3>Parmegiana</h3>
+          <p>Clássico brasileiro com toque especial.</p>
+          <a href="cardapio.html#parmegiana" class="btn highlight-btn">
+            Ver
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- COZINHA -->
+<section class="section container">
+  <div class="section-header reveal">
+    <h2>Na Cozinha</h2>
+    <p>Onde tudo começa</p>
+  </div>
+
+  <div class="cozinha-grid">
+    <div class="cozinha-card reveal">
+      <img src="https://bresca.es/wp-content/uploads/2024/03/tomates-y-queso-italianos.jpg">
+      <h3>Ingredientes Frescos</h3>
+      <p>Selecionados diariamente para garantir sabor e qualidade.</p>
+    </div>
+
+    <div class="cozinha-card reveal">
+      <img src="https://compactaprint.com.br/wp-content/uploads/2024/07/Como-Lucrar-Cozinhando.jpg">
+      <h3>Técnica & Precisão</h3>
+      <p>Processos cuidadosos que respeitam cada ingrediente.</p>
+    </div>
+
+    <div class="cozinha-card reveal">
+      <img src="https://seucreditodigital.com.br/wp-content/uploads/2024/01/chef-de-cozinha-1229x720.jpg">
+      <h3>Paixão pelo Sabor</h3>
+      <p>Cada prato é preparado com dedicação e criatividade.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COZINHEIROS -->
+<section id="cozinheiros" class="section container">
+  <div class="section-header reveal">
+    <h2>Conheça Nossa Equipe</h2>
+    <p>Paixão, técnica e dedicação em cada detalhe</p>
+  </div>
+
+  <div class="chefs-img reveal">
+    <img src="https://www.lojabrazil.com.br/blog/wp-content/uploads/2022/01/capa-imagem-blog-motivar-equipe-cozinha1683-x-716-px.png"
+      alt="Equipe de Cozinheiros">
+  </div>
+
+  <div class="cozinheiros-content">
+    <div class="cozinheiros-info reveal">
+      <p>
+        Nosso time é formado por profissionais experientes que trabalham com
+        dedicação e respeito à gastronomia brasileira, entregando sempre o
+        melhor para nossos clientes.
+      </p>
+    </div>
+
+    <div class="cozinheiros-image reveal">
+      <img src="img/CHEF.gif" alt="Chef animado">
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2025 ChefMaster — Todos os direitos reservados</p>
+    <div class="socials">
+      <a href="#" target="_blank">
+        <i class="fab fa-instagram"></i> <!-- Ícone do Instagram -->
+      </a>
+      <a href="#" target="_blank">
+        <i class="fab fa-facebook-f"></i> <!-- Ícone do Facebook -->
+      </a>
+      <a href="#" target="_blank">
+        <i class="fab fa-twitter"></i> <!-- Ícone do Twitter -->
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- SCROLL REVEAL SCRIPT -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
